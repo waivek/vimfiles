@@ -36,6 +36,8 @@ endif
 if has('unix') || has('linux')
     if exists('$WSL_DISTRO_NAME')
         let &viminfo = &viminfo . '~/.vim/_viminfo_wsl'
+    elseif exists('$SSH_CONNECTION')
+        let &viminfo = &viminfo . '~/.vim/_viminfo_ssh'
     else
         let &viminfo = &viminfo . '~/.vim/_viminfo_linux'
     endif

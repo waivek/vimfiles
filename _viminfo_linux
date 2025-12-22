@@ -21,7 +21,13 @@ $
 
 # Command Line History (newest to oldest):
 :qa
-|2,0,1766408412,,"qa"
+|2,0,1766410753,,"qa"
+: /.do	
+|2,0,1766410753,," /.do	"
+:qa!
+|2,0,1766410341,,"qa!"
+:e config
+|2,0,1766410244,,"e config"
 :set nonumber
 |2,0,1766406241,,"set nonumber"
 :q
@@ -76,8 +82,6 @@ $
 |2,0,1760955373,,"Date 2025-10-20"
 :Date
 |2,0,1760955363,,"Date"
-:qa!
-|2,0,1760954928,,"qa!"
 :CocRestart
 |2,0,1755518056,,"CocRestart"
 :e 
@@ -1274,8 +1278,6 @@ $
 |2,0,1735229216,,"verbose command Profile"
 :e scp://128.140.63.20//home/vivek/file1.txt
 |2,0,1735227312,,"e scp://128.140.63.20//home/vivek/file1.txt"
-:e config
-|2,0,1735227297,,"e config"
 :e ftp://128.140.63.20/home/vivek/file.txt
 |2,0,1735227179,,"e ftp://128.140.63.20/home/vivek/file.txt"
 :e ssh://128.140.63.20/home/vivek/file.txt
@@ -18703,36 +18705,66 @@ $
 |3,0,36,0,1,0,1761749111,"Legacy "
 
 # File marks:
-'0  47  13  ~/.vim/vimrc
-|4,48,47,13,1766408413,"~/.vim/vimrc"
-'1  21  21  ~/.config/setup.bash
-|4,49,21,21,1766407380,"~/.config/setup.bash"
-'2  21  21  ~/.config/setup.bash
-|4,50,21,21,1766407380,"~/.config/setup.bash"
-'3  60  0  ~/.vim/templates/template.bash
-|4,51,60,0,1766406398,"~/.vim/templates/template.bash"
-'4  60  0  ~/.vim/templates/template.bash
-|4,52,60,0,1766406398,"~/.vim/templates/template.bash"
-'5  60  0  ~/.vim/templates/template.bash
-|4,53,60,0,1766406398,"~/.vim/templates/template.bash"
-'6  60  0  ~/.vim/templates/template.bash
-|4,54,60,0,1766406398,"~/.vim/templates/template.bash"
-'7  23  0  ~/bash/source_vs_bash.bash
-|4,55,23,0,1766406181,"~/bash/source_vs_bash.bash"
-'8  23  0  ~/bash/source_vs_bash.bash
-|4,56,23,0,1766406181,"~/bash/source_vs_bash.bash"
-'9  23  0  ~/bash/source_vs_bash.bash
-|4,57,23,0,1766406181,"~/bash/source_vs_bash.bash"
+'0  40  54  ~/.vim/vimrc
+|4,48,40,54,1766410754,"~/.vim/vimrc"
+'1  1  21  ~/.config/git/token.gitconfig
+|4,49,1,21,1766410341,"~/.config/git/token.gitconfig"
+'2  1  21  ~/.config/git/token.gitconfig
+|4,50,1,21,1766410341,"~/.config/git/token.gitconfig"
+'3  49  13  ~/.vim/vimrc
+|4,51,49,13,1766408413,"~/.vim/vimrc"
+'4  49  13  ~/.vim/vimrc
+|4,52,49,13,1766408413,"~/.vim/vimrc"
+'5  47  13  ~/.vim/vimrc
+|4,53,47,13,1766408413,"~/.vim/vimrc"
+'6  47  13  ~/.vim/vimrc
+|4,54,47,13,1766408413,"~/.vim/vimrc"
+'7  21  21  ~/.config/setup.bash
+|4,55,21,21,1766407380,"~/.config/setup.bash"
+'8  21  21  ~/.config/setup.bash
+|4,56,21,21,1766407380,"~/.config/setup.bash"
+'9  21  21  ~/.config/setup.bash
+|4,57,21,21,1766407380,"~/.config/setup.bash"
 
 # Jumplist (newest first):
+-'  40  54  ~/.vim/vimrc
+|4,39,40,54,1766410754,"~/.vim/vimrc"
+-'  1  21  ~/.config/git/token.gitconfig
+|4,39,1,21,1766410700,"~/.config/git/token.gitconfig"
+-'  1  21  ~/.config/git/token.gitconfig
+|4,39,1,21,1766410341,"~/.config/git/token.gitconfig"
+-'  1  0  ~/.config/git/config
+|4,39,1,0,1766410245,"~/.config/git/config"
+-'  1  0  ~/.config/git/config
+|4,39,1,0,1766410245,"~/.config/git/config"
+-'  49  13  ~/.vim/vimrc
+|4,39,49,13,1766408413,"~/.vim/vimrc"
 -'  47  13  ~/.vim/vimrc
 |4,39,47,13,1766408413,"~/.vim/vimrc"
+-'  47  13  ~/.vim/vimrc
+|4,39,47,13,1766408413,"~/.vim/vimrc"
+-'  1  0  ~/.vim/vimrc
+|4,39,1,0,1766408411,"~/.vim/vimrc"
+-'  1  0  ~/.vim/vimrc
+|4,39,1,0,1766408411,"~/.vim/vimrc"
 -'  1  0  ~/.vim/vimrc
 |4,39,1,0,1766408411,"~/.vim/vimrc"
 -'  21  21  ~/.config/setup.bash
 |4,39,21,21,1766407380,"~/.config/setup.bash"
 -'  21  21  ~/.config/setup.bash
 |4,39,21,21,1766407380,"~/.config/setup.bash"
+-'  21  21  ~/.config/setup.bash
+|4,39,21,21,1766407380,"~/.config/setup.bash"
+-'  21  21  ~/.config/setup.bash
+|4,39,21,21,1766407380,"~/.config/setup.bash"
+-'  19  110  ~/.config/setup.bash
+|4,39,19,110,1766407347,"~/.config/setup.bash"
+-'  6  42  ~/.config/setup.bash
+|4,39,6,42,1766407347,"~/.config/setup.bash"
+-'  19  110  ~/.config/setup.bash
+|4,39,19,110,1766407347,"~/.config/setup.bash"
+-'  6  42  ~/.config/setup.bash
+|4,39,6,42,1766407347,"~/.config/setup.bash"
 -'  19  110  ~/.config/setup.bash
 |4,39,19,110,1766407347,"~/.config/setup.bash"
 -'  6  42  ~/.config/setup.bash
@@ -18745,6 +18777,14 @@ $
 |4,39,1,0,1766407345,"~/.config/setup.bash"
 -'  1  0  ~/.config/setup.bash
 |4,39,1,0,1766407345,"~/.config/setup.bash"
+-'  1  0  ~/.config/setup.bash
+|4,39,1,0,1766407345,"~/.config/setup.bash"
+-'  1  0  ~/.config/setup.bash
+|4,39,1,0,1766407345,"~/.config/setup.bash"
+-'  60  0  ~/.vim/templates/template.bash
+|4,39,60,0,1766406398,"~/.vim/templates/template.bash"
+-'  60  0  ~/.vim/templates/template.bash
+|4,39,60,0,1766406398,"~/.vim/templates/template.bash"
 -'  60  0  ~/.vim/templates/template.bash
 |4,39,60,0,1766406398,"~/.vim/templates/template.bash"
 -'  60  0  ~/.vim/templates/template.bash
@@ -18757,6 +18797,14 @@ $
 |4,39,1,0,1766406197,"~/.vim/templates/template.bash"
 -'  1  0  ~/.vim/templates/template.bash
 |4,39,1,0,1766406197,"~/.vim/templates/template.bash"
+-'  1  0  ~/.vim/templates/template.bash
+|4,39,1,0,1766406197,"~/.vim/templates/template.bash"
+-'  1  0  ~/.vim/templates/template.bash
+|4,39,1,0,1766406197,"~/.vim/templates/template.bash"
+-'  23  0  ~/bash/source_vs_bash.bash
+|4,39,23,0,1766406181,"~/bash/source_vs_bash.bash"
+-'  23  0  ~/bash/source_vs_bash.bash
+|4,39,23,0,1766406181,"~/bash/source_vs_bash.bash"
 -'  23  0  ~/bash/source_vs_bash.bash
 |4,39,23,0,1766406181,"~/bash/source_vs_bash.bash"
 -'  23  0  ~/bash/source_vs_bash.bash
@@ -18773,6 +18821,10 @@ $
 |4,39,1,0,1766406177,"~/bash/source_vs_bash.bash"
 -'  1  0  ~/bash/source_vs_bash.bash
 |4,39,1,0,1766406177,"~/bash/source_vs_bash.bash"
+-'  1  0  ~/bash/source_vs_bash.bash
+|4,39,1,0,1766406177,"~/bash/source_vs_bash.bash"
+-'  1  0  ~/bash/source_vs_bash.bash
+|4,39,1,0,1766406177,"~/bash/source_vs_bash.bash"
 -'  1  0  ~/ui-components-css/static/css-utilities/wide-tall.css
 |4,39,1,0,1766286443,"~/ui-components-css/static/css-utilities/wide-tall.css"
 -'  1  0  ~/ui-components-css/static/css-utilities/wide-tall.css
@@ -18783,6 +18835,14 @@ $
 |4,39,1,0,1766286443,"~/ui-components-css/static/css-utilities/wide-tall.css"
 -'  1  0  ~/ui-components-css/static/css-utilities/wide-tall.css
 |4,39,1,0,1766286443,"~/ui-components-css/static/css-utilities/wide-tall.css"
+-'  1  0  ~/ui-components-css/static/css-utilities/wide-tall.css
+|4,39,1,0,1766286443,"~/ui-components-css/static/css-utilities/wide-tall.css"
+-'  1  0  ~/ui-components-css/static/css-utilities/wide-tall.css
+|4,39,1,0,1766286443,"~/ui-components-css/static/css-utilities/wide-tall.css"
+-'  4  0  ~/ui-components-css/static/css-utilities/overrides.css
+|4,39,4,0,1766286434,"~/ui-components-css/static/css-utilities/overrides.css"
+-'  4  0  ~/ui-components-css/static/css-utilities/overrides.css
+|4,39,4,0,1766286434,"~/ui-components-css/static/css-utilities/overrides.css"
 -'  4  0  ~/ui-components-css/static/css-utilities/overrides.css
 |4,39,4,0,1766286434,"~/ui-components-css/static/css-utilities/overrides.css"
 -'  4  0  ~/ui-components-css/static/css-utilities/overrides.css
@@ -18807,6 +18867,14 @@ $
 |4,39,1,0,1766286430,"~/ui-components-css/static/css-utilities/overrides.css"
 -'  1  0  ~/ui-components-css/static/css-utilities/overrides.css
 |4,39,1,0,1766286430,"~/ui-components-css/static/css-utilities/overrides.css"
+-'  1  0  ~/ui-components-css/static/css-utilities/overrides.css
+|4,39,1,0,1766286430,"~/ui-components-css/static/css-utilities/overrides.css"
+-'  1  0  ~/ui-components-css/static/css-utilities/overrides.css
+|4,39,1,0,1766286430,"~/ui-components-css/static/css-utilities/overrides.css"
+-'  4  0  ~/ui-components-css/static/css-utilities/spacing.css
+|4,39,4,0,1766286427,"~/ui-components-css/static/css-utilities/spacing.css"
+-'  4  0  ~/ui-components-css/static/css-utilities/spacing.css
+|4,39,4,0,1766286427,"~/ui-components-css/static/css-utilities/spacing.css"
 -'  4  0  ~/ui-components-css/static/css-utilities/spacing.css
 |4,39,4,0,1766286427,"~/ui-components-css/static/css-utilities/spacing.css"
 -'  4  0  ~/ui-components-css/static/css-utilities/spacing.css
@@ -18835,6 +18903,10 @@ $
 |4,39,1,0,1766286423,"~/ui-components-css/static/css-utilities/spacing.css"
 -'  1  0  ~/ui-components-css/static/css-utilities/spacing.css
 |4,39,1,0,1766286423,"~/ui-components-css/static/css-utilities/spacing.css"
+-'  1  0  ~/ui-components-css/static/css-utilities/spacing.css
+|4,39,1,0,1766286423,"~/ui-components-css/static/css-utilities/spacing.css"
+-'  1  0  ~/ui-components-css/static/css-utilities/spacing.css
+|4,39,1,0,1766286423,"~/ui-components-css/static/css-utilities/spacing.css"
 -'  3  40  ~/tooling/tailwind-ai-rules.txt
 |4,39,3,40,1766286323,"~/tooling/tailwind-ai-rules.txt"
 -'  3  40  ~/tooling/tailwind-ai-rules.txt
@@ -18851,92 +18923,21 @@ $
 |4,39,3,40,1766286323,"~/tooling/tailwind-ai-rules.txt"
 -'  3  40  ~/tooling/tailwind-ai-rules.txt
 |4,39,3,40,1766286323,"~/tooling/tailwind-ai-rules.txt"
--'  1  0  ~/tooling/tailwind-ai-rules.txt
-|4,39,1,0,1766196094,"~/tooling/tailwind-ai-rules.txt"
--'  1  0  ~/tooling/tailwind-ai-rules.txt
-|4,39,1,0,1766196094,"~/tooling/tailwind-ai-rules.txt"
--'  1  0  ~/tooling/tailwind-ai-rules.txt
-|4,39,1,0,1766196094,"~/tooling/tailwind-ai-rules.txt"
--'  1  0  ~/tooling/tailwind-ai-rules.txt
-|4,39,1,0,1766196094,"~/tooling/tailwind-ai-rules.txt"
--'  1  0  ~/tooling/tailwind-ai-rules.txt
-|4,39,1,0,1766196094,"~/tooling/tailwind-ai-rules.txt"
--'  1  0  ~/tooling/tailwind-ai-rules.txt
-|4,39,1,0,1766196094,"~/tooling/tailwind-ai-rules.txt"
--'  1  0  ~/tooling/tailwind-ai-rules.txt
-|4,39,1,0,1766196094,"~/tooling/tailwind-ai-rules.txt"
--'  1  0  ~/tooling/tailwind-ai-rules.txt
-|4,39,1,0,1766196094,"~/tooling/tailwind-ai-rules.txt"
--'  108  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,108,7,1765801293,"~/ui-components-css/filters_and_pagination.py"
--'  108  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,108,7,1765801293,"~/ui-components-css/filters_and_pagination.py"
--'  108  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,108,7,1765801293,"~/ui-components-css/filters_and_pagination.py"
--'  108  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,108,7,1765801293,"~/ui-components-css/filters_and_pagination.py"
--'  108  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,108,7,1765801293,"~/ui-components-css/filters_and_pagination.py"
--'  108  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,108,7,1765801293,"~/ui-components-css/filters_and_pagination.py"
--'  108  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,108,7,1765801293,"~/ui-components-css/filters_and_pagination.py"
--'  108  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,108,7,1765801293,"~/ui-components-css/filters_and_pagination.py"
--'  108  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,108,7,1765801293,"~/ui-components-css/filters_and_pagination.py"
--'  6  36  ~/ui-components-css/filters_and_pagination.py
-|4,39,6,36,1765799326,"~/ui-components-css/filters_and_pagination.py"
--'  6  36  ~/ui-components-css/filters_and_pagination.py
-|4,39,6,36,1765799326,"~/ui-components-css/filters_and_pagination.py"
--'  6  36  ~/ui-components-css/filters_and_pagination.py
-|4,39,6,36,1765799326,"~/ui-components-css/filters_and_pagination.py"
--'  6  36  ~/ui-components-css/filters_and_pagination.py
-|4,39,6,36,1765799326,"~/ui-components-css/filters_and_pagination.py"
--'  6  36  ~/ui-components-css/filters_and_pagination.py
-|4,39,6,36,1765799326,"~/ui-components-css/filters_and_pagination.py"
--'  6  36  ~/ui-components-css/filters_and_pagination.py
-|4,39,6,36,1765799326,"~/ui-components-css/filters_and_pagination.py"
--'  6  36  ~/ui-components-css/filters_and_pagination.py
-|4,39,6,36,1765799326,"~/ui-components-css/filters_and_pagination.py"
--'  6  36  ~/ui-components-css/filters_and_pagination.py
-|4,39,6,36,1765799326,"~/ui-components-css/filters_and_pagination.py"
--'  6  36  ~/ui-components-css/filters_and_pagination.py
-|4,39,6,36,1765799326,"~/ui-components-css/filters_and_pagination.py"
--'  27  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,27,7,1765799325,"~/ui-components-css/filters_and_pagination.py"
--'  27  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,27,7,1765799325,"~/ui-components-css/filters_and_pagination.py"
--'  27  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,27,7,1765799325,"~/ui-components-css/filters_and_pagination.py"
--'  27  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,27,7,1765799325,"~/ui-components-css/filters_and_pagination.py"
--'  27  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,27,7,1765799325,"~/ui-components-css/filters_and_pagination.py"
--'  27  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,27,7,1765799325,"~/ui-components-css/filters_and_pagination.py"
--'  27  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,27,7,1765799325,"~/ui-components-css/filters_and_pagination.py"
--'  27  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,27,7,1765799325,"~/ui-components-css/filters_and_pagination.py"
--'  27  7  ~/ui-components-css/filters_and_pagination.py
-|4,39,27,7,1765799325,"~/ui-components-css/filters_and_pagination.py"
--'  51  12  ~/ui-components-css/filters_and_pagination.py
-|4,39,51,12,1765798917,"~/ui-components-css/filters_and_pagination.py"
--'  51  12  ~/ui-components-css/filters_and_pagination.py
-|4,39,51,12,1765798917,"~/ui-components-css/filters_and_pagination.py"
+-'  3  40  ~/tooling/tailwind-ai-rules.txt
+|4,39,3,40,1766286323,"~/tooling/tailwind-ai-rules.txt"
 
 # Buffer list:
-%~/.vim/vimrc	47	13
+%~/.config/git/token.gitconfig	1	21
+%~/.config/git/config	1	0
+%~/.vim/vimrc	40	54
 
 # History of marks within files (newest to oldest):
 
 > ~/.vim/vimrc
-	*	1766408411	0
-	"	47	13
-	^	47	2
-	.	88	0
-	+	1	41
+	*	1766410753	0
+	"	40	54
+	^	40	55
+	.	39	26
 	+	1	44
 	+	1	40
 	+	1	28
@@ -19013,29 +19014,54 @@ $
 	+	1	20
 	+	1	1
 	+	1	0
-	+	124	0
-	+	428	0
-	+	1150	0
-	+	576	5
-	+	94	0
-	+	46	0
-	+	94	25
-	+	94	21
-	+	94	1
-	+	66	33
-	+	94	0
-	+	47	0
-	+	40	0
+	+	126	0
+	+	430	0
+	+	1152	0
+	+	578	5
+	+	96	0
+	+	48	0
+	+	96	25
+	+	96	21
+	+	96	1
+	+	68	33
+	+	96	0
+	+	49	0
+	+	42	0
 	+	37	40
 	+	37	6
 	+	38	40
-	+	40	0
-	+	41	0
+	+	42	0
+	+	43	0
 	+	37	0
-	+	314	0
-	+	87	0
-	+	47	0
-	+	88	0
+	+	316	0
+	+	89	0
+	+	49	0
+	+	90	0
+	+	39	26
+
+> ~/.config/git/token.gitconfig
+	*	1766410698	0
+	"	1	21
+	^	1	22
+	.	1	36
+	+	2	21
+	+	2	0
+	+	1	0
+	+	2	0
+	+	1	0
+	+	2	21
+	+	1	36
+	a	1	36
+	b	1	36
+
+> ~/.config/git/config
+	*	1766410244	0
+	"	1	0
+	.	14	0
+	+	8	17
+	+	9	8
+	+	10	0
+	+	14	0
 
 > ~/.config/setup.bash
 	*	1766407354	0
@@ -21835,15 +21861,6 @@ $
 	+	1	0
 	+	9	0
 
-> ~/.config/git/config
-	*	1750466265	0
-	"	1	0
-	.	14	0
-	+	8	17
-	+	9	8
-	+	10	0
-	+	14	0
-
 > ~/tmp/token.txt
 	*	1750466167	0
 	"	1	0
@@ -21851,21 +21868,6 @@ $
 	.	2	0
 	+	1	39
 	+	2	0
-
-> ~/.config/git/token.gitconfig
-	*	1750466088	0
-	"	1	36
-	^	2	62
-	.	1	36
-	+	2	21
-	+	2	0
-	+	1	0
-	+	2	0
-	+	1	0
-	+	2	21
-	+	1	36
-	a	1	36
-	b	1	36
 
 > /tmp/crontab.edUYib/crontab
 	*	1750466004	0
