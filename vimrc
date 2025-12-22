@@ -44,7 +44,7 @@ endif
 filetype indent plugin on | syntax on 
 
 call plug#begin()
-" Plug 'github/copilot.vim'
+Plug 'github/copilot.vim'
 Plug 'mbbill/undotree'
 " Make sure pyflakes and eslint are installed
 " Install tabular
@@ -85,7 +85,7 @@ Plug 'tpope/vim-surround'
 Plug 'tpope/vim-repeat'
 
 
-" Plug 'puremourning/vimspector'
+Plug 'puremourning/vimspector'
 Plug 'leafOfTree/vim-vue-plugin'
 
 Plug 'arcticicestudio/nord-vim'
