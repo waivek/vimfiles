@@ -52,39 +52,18 @@ endfunction
 
 
 function! s:GetExistingOldFilesDictionaries()
+    let start_time = reltimefloat(reltime())
     let is_windows = has('win32') || has('win64')
     let l:home = is_windows ? escape(expand("~"), '\') : expand("~")
     let l:pattern = "^\\~"
+    let expanded_paths = map(copy(v:oldfiles), 'substitute(v:val, l:pattern, l:home, "")') " we use substitute instead of escape for faster but less accurate result
+    let paths = filter(expanded_paths, 'filereadable(v:val)')
+    let time_taken = reltimefloat(reltime()) - start_time
+
+
     let l:a1 = map(copy(v:oldfiles), '{"oldfiles_index": v:key+1, "uniquetail": fnamemodify(v:val, ":t"), "tail": fnamemodify(v:val, ":t"), "text": substitute(v:val, l:pattern, l:home, "")  }')
-
-    " Local files: checked right away
-    let l:filtered_a3 = filter(copy(l:a1), 'v:val.text !~# "^/mnt/" && filereadable(v:val.text)')
-
-    " /mnt files: checked in the background (cold /mnt/c lookups on WSL can block for seconds), added when confirmed
-    let s:mnt_oldfiles = filter(copy(l:a1), 'v:val.text =~# "^/mnt/"')
-    if !empty(s:mnt_oldfiles)
-        call s:CheckMntOldfilesAsync()
-    endif
+    let l:filtered_a3 = filter(copy(l:a1), 'filereadable(v:val["text"])')
     return l:filtered_a3
-endfunction
-
-function! s:CheckMntOldfilesAsync()
-    let s:mnt_readable_idx = []
-    let l:script = 'i=0; while IFS= read -r f; do i=$((i+1)); [ -f "$f" ] && [ -r "$f" ] && echo $i; done'
-    let l:job = job_start(['sh', '-c', l:script], {
-        \ 'in_io': 'pipe',
-        \ 'out_cb': {ch, msg -> add(s:mnt_readable_idx, str2nr(msg))},
-        \ 'close_cb': function('s:OnMntOldfilesChecked'),
-        \ })
-    let l:ch = job_getchannel(l:job)
-    call ch_sendraw(l:ch, join(map(copy(s:mnt_oldfiles), 'v:val.text'), "\n") . "\n")
-    call ch_close_in(l:ch)
-endfunction
-
-function! s:OnMntOldfilesChecked(channel)
-    let l:mnt = map(copy(s:mnt_readable_idx), 's:mnt_oldfiles[v:val - 1]')
-    " Merge and restore the original most-recent-first order
-    let g:existing_oldfiles = sort(g:existing_oldfiles + l:mnt, {a, b -> a.oldfiles_index - b.oldfiles_index})
 endfunction
 function! s:PrintList(list)
     let string = join(map(copy(a:list), 'v:val'), "\n")
